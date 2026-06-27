@@ -1,0 +1,32 @@
+[project]
+name = "voice-agent-backend"
+version = "0.1.0"
+description = "Conversational Voice Agent with Live Monitoring & Warm Transfer"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.111",
+  "uvicorn[standard]>=0.29",
+  "pydantic-settings>=2.2",
+  "python-socketio>=5.11",
+  "livekit-api>=0.7",
+  "livekit-agents>=1.0",
+  "livekit-plugins-deepgram>=0.6",
+  "livekit-plugins-openai>=0.8",
+  "livekit-plugins-elevenlabs>=0.3",
+  "livekit-plugins-silero>=0.6",
+  "aiosqlite>=0.20",
+  "twilio>=9.0",
+  "openai>=1.30",
+  "httpx>=0.27",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+  "pytest-asyncio>=0.23",
+  "httpx>=0.27",
+]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
