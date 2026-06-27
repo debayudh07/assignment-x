@@ -56,7 +56,6 @@ async def entrypoint(ctx: JobContext):
         llm=lk_google.LLM(model="gemini-3.1-flash-lite"),
         tts=elevenlabs.TTS(
             voice_id="EXAVITQu4vr4xnSDxMaL",  # Sarah (Free Tier)
-            api_key=os.environ.get("ELEVEN_API_KEY", "")
         ),
     )
 
